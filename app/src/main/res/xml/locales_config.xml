@@ -15,6 +15,7 @@
     <locale android:name="vi-VN" />
     <locale android:name="it-IT" />
     <locale android:name="de-DE" />
+    <locale android:name="fr-FR" />
     <locale android:name="uk-UA" />
     <locale android:name="zh-ME" />
 </locale-config>

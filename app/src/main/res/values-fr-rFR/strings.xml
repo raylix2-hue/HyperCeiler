@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ This file is part of HyperCeiler.
+  ~
+  ~ HyperCeiler is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <https://www.gnu.org/licenses/>.
+  ~
+  ~ Copyright (C) 2023-2026 HyperCeiler Contributions
+  -->
+<resources>
+    <string name="search_history_description">Historique de recherche</string>
+    <string name="search_history_clear_description">Effacer l\'historique de recherche</string>
+    <string name="revert">Rétablir</string>
+    <string name="custom_order_title">Personnalisé</string>
+    <string name="app_version_update">Nouvelle version</string>
+    <string name="developer_build">DEV</string>
+    <string name="device_name">Nom de l\'appareil</string>
+    <string name="app_device_version_parameters">Version de l\'OS</string>
+    <string name="pull_to_enter_private">Tirer vers le bas pour ouvrir l\'espace privé</string>
+    <string name="release_enter_private">Relâcher pour ouvrir l\'espace privé</string>
+    <!--Pop-up window/miuix part-->
+    <string name="miuix_appcompat_action_mode_select_all">Tout sélectionner</string>
+    <string name="miuix_appcompat_cancel_description">Annuler</string>
+    <string name="miuix_appcompat_confirm_description">OK</string>
+    <string name="miuix_appcompat_select_all_description">Tout sélectionner</string>
+    <string name="miuix_appcompat_deselect_all_description">Tout désélectionner</string>
+    <string name="miuix_appcompat_delete_description">Supprimer</string>
+    <string name="miuix_appcompat_search_action_mode_cancel">Annuler</string>
+    <string name="miuix_appcompat_search_input_description">Rechercher</string>
+    <string name="miuix_appcompat_actionbar_immersion_button_more_description">Plus</string>
+    <string name="miuix_appcompat_action_mode_inverse">Tout désélectionner</string>
+    <!--HyperCeiler Settings/About Page-->
+    <string name="tip">Astuce</string>
+    <string name="root">Certaines fonctionnalités ne sont pas disponibles sans l\'autorisation Root/Su</string>
+    <string name="soft_reboot">Redémarrer </string>
+    <string name="restart_app_desc">Voulez-vous vraiment redémarrer %1$s maintenant ?</string>
+    <string name="hyperceiler_restart_quick">Redémarrer rapidement les applications</string>
+    <string name="hook_failed">HyperCeiler n\'est pas encore activé. Veuillez vérifier que LSPosed est activé et que HyperCeiler est autorisé à démarrer automatiquement. Si c\'est le cas, redémarrez ou réoptimisez le module.</string>
+    <string name="kill_failed">Impossible de terminer le processus. Veuillez vérifier que HyperCeiler dispose des autorisations Root/Su.</string>
+    <string name="start_failed">Impossible de démarrer l\'activité. Veuillez vérifier que HyperCeiler dispose des autorisations Root/Su.</string>
+    <string name="pid_failed">L\'application cible n\'est pas en cours d\'exécution et n\'a pas besoin d\'être redémarrée.</string>
+    <string name="reboot_failed">Échec du redémarrage. Veuillez vérifier que HyperCeiler dispose de l\'autorisation Root/Su.</string>
+    <string name="experimental_features">Fonctionnalités expérimentales</string>
+    <!--HyperCeiler Tips-->
+    <string name="error">Erreur</string>
+    <string name="warn">Attention</string>
+    <string name="module_app_failed">Une erreur fatale s\'est produite dans le module</string>
+    <string name="module_app_copy_desc">Appuyez longuement sur le contenu pour le copier</string>
+    <string name="module_title_1">Informations de base</string>
+    <string name="module_title_2">Pile d\'appels</string>
+    <string name="app_error_desc">HyperCeiler s\'est fermé de façon inattendue. Pour nous aider à corriger ce problème, veuillez fournir les informations ci-dessous :\n\nAppuyez longuement sur un message pour tout copier.</string>
+    <string name="app_exit">OK</string>
+    <string name="safe_mode_desc">%1$s est passé en mode sans échec en raison de plantages répétés, et les fonctionnalités de HyperCeiler ont été temporairement désactivées.</string>
+    <string name="safe_mode_history">Voir les journaux d\'exceptions</string>
+    <string name="safe_mode_cancel">Désactiver le mode sans échec</string>
+    <string name="safe_mode_ok">Annuler</string>
+    <string name="safe_mode_later_title">Astuce</string>
+    <string name="safe_mode_later_desc">%1$s est toujours en mode sans échec et les fonctionnalités de HyperCeiler sont désactivées. Désactiver le mode sans échec ?</string>
+    <string name="safe_mode_banner_title">Mode sans échec actif</string>
+    <string name="safe_mode_banner_desc">Les fonctionnalités de HyperCeiler pour %1$s ont été temporairement désactivées par le mode sans échec automatique après des plantages répétés. Appuyez pour gérer.</string>
+    <string name="safe_mode_recorder_title">Journaux d\'exceptions</string>
+    <string name="safe_mode_recorder_file">Fichier</string>
+    <string name="safe_mode_recorder_class">Classe</string>
+    <string name="safe_mode_recorder_method">Méthode</string>
+    <string name="safe_mode_recorder_line">Ligne</string>
+    <string name="safe_mode_recorder_msg">Message d\'exception</string>
+    <string name="safe_mode_recorder_st">Trace de la pile</string>
+    <string name="error_message">Message d\'exception</string>
+    <string name="error_type">Type d\'exception</string>
+    <string name="error_file_name">Nom du fichier</string>
+    <string name="error_time">Heure d\'enregistrement</string>
+    <string name="error_version_name">Nom de version</string>
+    <string name="error_git_hash">Hash Git</string>
+    <string name="error_build_time">Date de compilation</string>
+    <string name="copy_ok">Copié dans le presse-papiers</string>
+    <string name="notification_channel_app_crash_name">L\'application fonctionne anormalement</string>
+    <string name="notification_title_message_emergency_crash">%s a planté plusieurs fois</string>
+    <string name="notification_content_message">Cliquez pour voir les détails</string>
+    <string name="notification_view">Voir</string>
+    <string name="tip_default">Astuce : voici l\'astuce par défaut. Si vous voyez ce message, cela signifie qu\'il y a un problème avec HyperCeiler. Veuillez le signaler au développeur dès que possible.</string>
+    <string name="headtip_warn_not_offical_rom">La ROM que vous utilisez n\'est peut-être pas une ROM officielle Xiaomi, et certaines fonctionnalités peuvent ne pas fonctionner. Veuillez contacter votre fournisseur pour plus de détails.</string>
+    <string name="headtip_warn_unsupport_xposed">%1$s utilise l\'API Xposed %2$d, mais HyperCeiler nécessite l\'API %3$d ou une version ultérieure. Les fonctionnalités du module ont été désactivées. Appuyez pour voir les détails.</string>
+    <string name="headtip_warn_framework_service_error">HyperCeiler n\'a pas pu lire les informations du framework depuis XposedService. Les fonctionnalités du module ont été désactivées par sécurité. Appuyez pour voir les détails.</string>
+    <string name="headtip_warn_unsupport_sysver">L\'appareil actuel fonctionne sous une version du système qui n\'est pas (entièrement) adaptée, ce qui peut entraîner des anomalies dans les fonctionnalités de HyperCeiler.</string>
+    <string name="headtip_warn_sign_verification_failed">La vérification de la signature a échoué. La version que vous utilisez n\'est peut-être pas la version officielle de HyperCeiler et pourrait contenir du code malveillant.</string>
+    <string name="headtip_tip_auto_safe_mode">Le mode sans échec peut désactiver le hook de certaines applications en cas de plantages répétés afin d\'assurer la sécurité. Cette fonctionnalité nécessite la portée System Framework. Nous vous recommandons vivement de cocher la portée System Framework pour activer le mode sans échec.</string>
+    <string name="headtip_tip_long_press_to_copy">Vous pouvez sélectionner du texte après un appui long ou double, ou le copier et l\'envoyer au développeur.</string>
+    <string name="happy_birthday_hyperceiler">Aujourd\'hui, c\'est l\'anniversaire de HyperCeiler !\nMerci pour votre soutien au cours de l\'année écoulée, et continuons ensemble cette année !</string>
+    <string name="headtip_tip_fuck_coolapk">Ce jour dans l\'histoire : Sevtinge a prononcé un discours important le 14 juillet 2022.</string>
+    <string name="headtip_notice_dead_logger_errcode">Le service de journalisation de l\'appareil fonctionne anormalement et les fonctionnalités de HyperCeiler seront limitées. Veuillez restaurer le service de journalisation.\nCode d\'erreur : %1$s</string>
+    <string name="headtip_notice_dead_logger">Le service de journalisation de l\'appareil fonctionne anormalement et les fonctionnalités de HyperCeiler seront limitées. Veuillez restaurer le service de journalisation.</string>
+    <string name="homepage_unsupported_version_message">La version actuelle du système n\'est pas incluse dans la liste d\'adaptation intégrée de HyperCeiler.\n\n%1$s\n\nLes versions du système prises en charge par cette version sont :\n%2$s\n\nHyperCeiler se fermera automatiquement dans 30 secondes afin d\'éviter de s\'exécuter dans un environnement système inconnu.</string>
+    <string name="homepage_unsupported_version_current">Version actuelle : Android SDK %1$d - HyperOS %2$s</string>
+    <string name="unsupported_system_func">Cette fonctionnalité n\'est pas prise en charge dans la version actuelle du système</string>
+    <string name="supported_system_func">Cette fonctionnalité est officiellement prise en charge dans la version actuelle du système</string>
+    <string name="feature_doing_func">Cette fonctionnalité est en cours de développement, restez à l\'écoute.</string>
+    <string name="load_failed">Échec du chargement.</string>
+    <!--System UI-->
+    <string name="system_ui">Interface système</string>
+    <!--System launcher-->
+    <string name="mihome">Lanceur système</string>
+    <!--Settings-->
+    <string name="system_settings">Paramètres</string>
+    <!--Security/Tablet security center-->
+    <string name="security_center_hyperos">Sécurité</string>
+    <!--Other-->
+    <string name="exit">Quitter</string>
+    <string name="ignore">Ignorer</string>
+    <string name="log_level">Niveau de journalisation</string>
+    <string name="log_level_none">Désactivé</string>
+    <string name="log_level_general">Journaux généraux</string>
+    <string name="log_level_detailed">Journaux détaillés</string>
+    <string name="disable_suggest">Désactiver la suggestion</string>
+    <string name="enable_suggest">Activer la suggestion</string>
+    <string name="logo_egg_NotificationName">Notification d\'easter egg</string>
+    <string name="logo_egg_NotificationName_tips">Ceci est une notification d\'easter egg</string>
+    <string name="logo_egg_Notification_tips">Veuillez activer les notifications dans les Paramètres pour voir les easter eggs</string>
+    <string name="logo_egg1">Waouh, vous avez vraiment trouvé cet endroit, c\'est incroyable !</string>
+    <string name="logo_egg2">Mince, est-ce qu\'on va me trouver même si je me cache ici…</string>
+    <string name="logo_egg3">Il n\'y a pas d\'œufs Android ici, mais il y a des œufs HyperCeiler !</string>
+    <string name="uninstall_title">Désinstaller HyperCeiler</string>
+    <string name="uninstall_summary">Après la désinstallation de HyperCeiler, la configuration du module reste dans la base de données du framework Xposed. Pour la supprimer complètement, allez d\'abord dans les paramètres du module pour réinitialiser la configuration, puis désinstallez-le.</string>
+    <string name="unsupported_func_tips">La source actuelle de la portée cible n\'est peut-être pas officielle Xiaomi. Pour des raisons de sécurité, toutes les fonctions de cette portée ont été désactivées. Essayez de passer à un paquet d\'application publié par Xiaomi, ou allez dans \"Paramètres HyperCeiler – Options pour les développeurs – Mode débogage\" pour spécifier la version montée et réessayez.</string>
+    <string name="help_framework_warning_title">Compatibilité du framework actuel</string>
+    <string name="help_framework_warning_unknown_framework">Framework actuel</string>
+    <string name="help_framework_warning_card_compatible">Le framework actuel répond aux exigences d\'exécution de HyperCeiler. Aucune anomalie de chargement Hook n\'a été détectée.</string>
+    <string name="help_framework_warning_card_incompatible">Le framework actuel ne répond pas aux exigences d\'exécution de HyperCeiler. Le chargement Hook a été arrêté. Veuillez passer à un autre framework compatible et réessayer.</string>
+    <string name="help_framework_warning_card_service_error">Les informations du framework actuel n\'ont pas pu être lues depuis XposedService. Le chargement Hook a été arrêté par sécurité. Veuillez vérifier l\'état du framework et réessayer.</string>
+    <string name="help_framework_warning_card_pending">HyperCeiler n\'a pas encore lu les informations du framework actuel depuis XposedService ; la compatibilité ne peut donc pas être confirmée pour le moment.</string>
+    <string name="help_framework_warning_section_framework_version">Version actuelle du framework :</string>
+    <string name="help_framework_warning_section_banner_reason">Pourquoi la page d\'accueil affiche-t-elle un avertissement ?</string>
+    <string name="help_framework_warning_banner_reason">L\'avertissement de la page d\'accueil n\'apparaît que lorsque HyperCeiler détecte que le framework actuel ne répond pas aux exigences minimales d\'exécution, ou que XposedService ne peut pas renvoyer les informations du framework normalement. Pour éviter toute instabilité due à un chargement Hook anormal, HyperCeiler arrête simultanément le chargement Hook.</string>
+    <string name="help_framework_warning_version_unavailable">Les informations de version du framework actuel n\'ont pas pu être lues depuis XposedService.</string>
+    <string name="debug_mode">Mode débogage</string>
+    <string name="open_debug_mode_tips">Cette option sert uniquement à gérer correctement la version montée de l\'application cible et ne doit être utilisée qu\'en cas de nécessité.\nPour l\'application en cours de débogage, le bon fonctionnement ne peut pas être garanti. Si vous l\'activez, veuillez **ne pas signaler** au développeur les problèmes survenant avec cette application cible.</string>
+    <string name="debug_mode_running">La portée cible actuelle est en mode débogage. Si ce n\'est pas nécessaire, veuillez le désactiver.\nVersion actuelle de l\'application : %1$s\nVersion cible sélectionnée : %2$s\nHook réussi : %3$s</string>
+    <string name="debug_mode_switch">Version de débogage</string>
+    <string name="debug_mode_home_version">Définir le code de version du lanceur</string>
+    <string name="debug_mode_home_version_desc">Un numéro de version trop élevé sera tout de même bloqué, veuillez donc le renseigner avec précaution.</string>
+    <!-- LogViewer -->
+    <string name="log_search_hint">Rechercher dans les journaux</string>
+    <string name="log_level_label">Niveau</string>
+    <string name="log_tag_label">Étiquette</string>
+    <string name="log_type_app">Journal de l\'app</string>
+    <string name="log_type_xposed">Journal Xposed</string>
+    <string name="log_filter_all">Tous</string>
+    <string name="log_tag_other">Autre</string>
+    <string name="log_menu_clear">Effacer les journaux</string>
+    <string name="log_menu_filter">Filtrer les journaux</string>
+    <string name="log_menu_export">Exporter les journaux</string>
+    <string name="log_menu_share">Partager les journaux</string>
+    <string name="log_clear_title">Effacer les journaux</string>
+    <string name="log_clear_all_message">Voulez-vous vraiment effacer tous les journaux ? Cela supprimera les journaux de l\'application, la base de données synchronisée des journaux Xposed et les journaux de plantage. Les journaux sources Xposed seront resynchronisés au prochain démarrage de l\'application.</string>
+    <string name="log_clear_success">Journaux effacés</string>
+    <string name="log_clear_failed">Échec de l\'effacement des journaux</string>
+    <string name="log_clear_in_progress">Effacement des journaux…</string>
+    <string name="log_export_preparing">Préparation de l\'exportation…</string>
+    <string name="log_export_success">Journaux exportés avec succès</string>
+    <string name="log_export_failed">Échec de l\'exportation des journaux</string>
+    <string name="log_share_title">Partager les journaux</string>
+    <string name="log_share_preparing">Préparation du partage…</string>
+    <string name="log_share_failed">Échec du partage des journaux</string>
+    <string name="log_share_text">Fichier journal HyperCeiler</string>
+    <string name="log_copy">Copier</string>
+    <string name="log_copy_success">Journaux copiés dans le presse-papiers</string>
+    <string name="log_empty_no_logs">Aucun journal pour le moment</string>
+    <string name="log_empty_no_results">Aucun journal correspondant trouvé</string>
+    <string name="log_empty_root_required">Accordez l\'autorisation Root et redémarrez l\'application pour charger les journaux</string>
+    <!-- Log detail dialog -->
+    <string name="log_detail_title">Détails du journal</string>
+    <string name="log_detail_time">Heure</string>
+    <string name="log_detail_level">Niveau</string>
+    <string name="log_detail_tag">Étiquette</string>
+    <string name="log_detail_message">Détails</string>
+
+    <!-- Log Viewer -->
+    <string name="log_loading">Chargement des journaux…</string>
+    <string name="log_viewer">Visionneuse de journaux</string>
+
+    <string name="tos_update_title">Contrat d\'utilisation et politique de confidentialité</string>
+    <string name="tos_update_desc">Nous avons récemment mis à jour notre contrat d\'utilisation et/ou notre politique de confidentialité. Veuillez les consulter.\nEn continuant à utiliser HyperCeiler, vous acceptez notre <annotation key="protocol">Contrat d\'utilisation</annotation> et notre <annotation key="privacy">Politique de confidentialité</annotation>.</string>
+</resources>

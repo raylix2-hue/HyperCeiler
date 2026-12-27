@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="provision_back_description">Retour</string>
+    <string name="provision_start_content_description">Démarrer</string>
+    <string name="provision_back">Retour</string>
+    <string name="provision_next">Suivant</string>
+    <string name="provision_skip_underline">Ignorer</string>
+    <string name="provision_permission_settings_title">Paramètres d\'autorisation</string>
+    <string name="provision_terms_and_statement_title">Conditions générales</string>
+    <string name="provision_basic_settings_title">Paramètres de base</string>
+    <string name="provision_agree_and_next">Accepter</string>
+    <string name="provision_agree_terms">J\'ai lu et j\'accepte le Contrat d\'utilisation et la Politique de confidentialité.</string>
+    <string name="provision_terms_of_use">Conditions générales</string>
+    <string name="provision_terms_of_use_label_use_network_china">Afin de vous fournir de meilleurs services, vous devez lire et accepter notre <annotation key="user_agreement">Contrat d\'utilisation</annotation> et notre <annotation key="privacy_policy">Politique de confidentialité</annotation> avant de continuer à utiliser HyperCeiler. Nous protégeons vos informations personnelles conformément aux lois, réglementations et politiques de confidentialité en vigueur.</string>
+    <string name="provision_terms_of_label_period"></string>
+    <string name="provision_protect_persoanl_info_statement">Nous protégeons vos informations personnelles conformément aux lois, réglementations et politiques de confidentialité en vigueur.</string>
+    <string name="provision_service_agreement">J\'ai lu et j\'accepte les conditions générales.</string>
+    <string name="provision_service_name_download">Téléchargements</string>
+    <string name="provision_service_policy_download"><Data>Lire et accepter la <a href="%1$s">Politique de confidentialité Thunder</a> et le <a href="%2$s">Contrat d\'utilisation des services réseau Thunder</a></Data></string>
+    <string name="provision_congratulation_title">Configuration terminée</string>
+    <string name="provision_congratulation_label">Bienvenue dans HyperCeiler</string>
+    <string name="provision_complete_text">Entrer dans HyperCeiler</string>
+
+    <string name="provision_set_permission_later">Vous pourrez définir ces autorisations nécessaires plus tard</string>
+    <string name="provision_permission_internet">Autoriser la connexion à Internet</string>
+    <string name="provision_permission_root">Autoriser les opérations en tant que Root</string>
+    <string name="provision_permission_installed_apps">Autoriser la lecture de la liste des applications installées</string>
+    <string name="provision_permission_lsp">Activer dans le gestionnaire Xposed</string>
+    <string name="provision_terms_of_use_loading">Chargement…</string>
+    <string name="provision_terms_of_use_verification_code_tip">Votre code de vérification est %1$s.</string>
+    <string name="provision_terms_of_use_verification_code_dialog_title">Saisissez votre code de vérification</string>
+    <string name="provision_terms_of_use_verification_code_dialog_desc">Vous pouvez le trouver dans notre Contrat d\'utilisation ou notre Politique de confidentialité</string>
+    <string name="provision_terms_of_use_verification_code_dialog_continue">Continuer</string>
+    <string name="provision_terms_of_use_processing">Synchronisation des données…</string>
+    <string name="provision_basic_settings_hide_app_icon">Icône sur l\'écran d\'accueil</string>
+    <string name="provision_basic_settings_category_app">Application</string>
+    <string name="provision_basic_settings_category_scope">Portée</string>
+    <string name="provision_basic_settings_language">Langue</string>
+    <string name="provision_basic_settings_scope_sync">Synchronisation des portées</string>
+    <string name="provision_basic_settings_scope_sync_desc">Garder les sélections de la page d\'accueil synchronisées avec les portées</string>
+    <string name="provision_basic_settings_scope">Portée</string>
+    <string name="provision_basic_settings_icon">Icône dans les Paramètres</string>
+    <string name="provision_basic_settings_icon_desc">Spécifier où l\'icône du module apparaîtra dans les Paramètres</string>
+    <string name="provision_basic_settings_icon_mode">Style d\'icône</string>
+    <string name="provision_basic_settings_icon_disable">Désactiver</string>
+    <string name="provision_basic_settings_icon_top">Haut</string>
+    <string name="provision_basic_settings_icon_medium">Milieu</string>
+    <string name="provision_basic_settings_icon_down">Bas</string>
+    <string name="provision_basic_settings_icon_miui_14">Style rectangle arrondi</string>
+    <string name="provision_basic_settings_icon_miui_13">Style découpe d\'arrière-plan</string>
+
+    <string name="provision_system_preparing">Préparation du système…</string>
+    <string name="provision_system_complete">Configuration terminée</string>
+    <string name="provision_scope_open_failed">Impossible d\'ouvrir la page des portées</string>
+
+    <string name="provision_get_md_failed">## Échec de la récupération du contenu.   \n - Vous pouvez visiter [ici](%URL%) pour voir le contenu d\'origine.   \n - Ou essayer d\'[actualiser](hyperceiler://refresh) cette page.</string>
+</resources>

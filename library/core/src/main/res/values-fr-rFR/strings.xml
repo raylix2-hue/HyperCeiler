@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ This file is part of HyperCeiler.
+  ~
+  ~ HyperCeiler is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <https://www.gnu.org/licenses/>.
+  ~
+  ~ Copyright (C) 2023-2026 HyperCeiler Contributions
+  -->
+<resources>
+
+    <!--Pop-up window/miuix part-->
+    <string name="miuix_appcompat_action_mode_select_all">Tout sélectionner</string>
+    <string name="miuix_appcompat_cancel_description">Annuler</string>
+    <string name="miuix_appcompat_confirm_description">OK</string>
+    <string name="miuix_appcompat_select_all_description">Tout sélectionner</string>
+    <string name="miuix_appcompat_deselect_all_description">Tout désélectionner</string>
+    <string name="miuix_appcompat_delete_description">Supprimer</string>
+    <string name="miuix_appcompat_search_action_mode_cancel">Annuler</string>
+    <string name="miuix_appcompat_search_input_description">Rechercher</string>
+    <string name="miuix_appcompat_actionbar_immersion_button_more_description">Plus</string>
+    <string name="miuix_appcompat_action_mode_inverse">Tout désélectionner</string>
+    <!--HyperCeiler Settings/About Page-->
+    <string name="tip">Astuce</string>
+    <string name="root">Certaines fonctionnalités ne sont pas disponibles sans l\'autorisation Root/Su</string>
+    <string name="soft_reboot">Redémarrer </string>
+    <string name="restart_app_desc">Voulez-vous vraiment redémarrer %1$s maintenant ?</string>
+    <string name="hyperceiler_restart_quick">Redémarrer rapidement les applications</string>
+    <string name="hook_failed">HyperCeiler n\'est pas encore activé. Veuillez vérifier que LSPosed est activé et que HyperCeiler est autorisé à démarrer automatiquement. Si c\'est le cas, redémarrez ou réoptimisez le module.</string>
+    <string name="kill_failed">Impossible de terminer le processus. Veuillez vérifier que HyperCeiler dispose des autorisations Root/Su.</string>
+    <string name="start_failed">Impossible de démarrer l\'activité. Veuillez vérifier que HyperCeiler dispose des autorisations Root/Su.</string>
+    <string name="pid_failed">L\'application cible n\'est pas en cours d\'exécution et n\'a pas besoin d\'être redémarrée.</string>
+    <string name="reboot_failed">Échec du redémarrage. Veuillez vérifier que HyperCeiler dispose de l\'autorisation Root/Su.</string>
+    <string name="experimental_features">Fonctionnalités expérimentales</string>
+    <!--HyperCeiler Tips-->
+    <string name="warn">Attention</string>
+    <string name="module_title_1">Informations de base</string>
+    <string name="module_title_2">Pile d\'appels</string>
+    <string name="app_error_desc">HyperCeiler s\'est fermé de façon inattendue. Pour nous aider à corriger ce problème, veuillez fournir les informations ci-dessous :\n\nAppuyez longuement sur un message pour tout copier.</string>
+    <string name="safe_mode_history">Voir les journaux d\'exceptions</string>
+    <string name="safe_mode_cancel">Désactiver le mode sans échec</string>
+    <string name="safe_mode_ok">Annuler</string>
+    <string name="safe_mode_later_title">Astuce</string>
+    <string name="safe_mode_recorder_title">Journaux d\'exceptions</string>
+    <string name="safe_mode_recorder_file">Fichier</string>
+    <string name="safe_mode_recorder_class">Classe</string>
+    <string name="safe_mode_recorder_method">Méthode</string>
+    <string name="safe_mode_recorder_line">Ligne</string>
+    <string name="safe_mode_recorder_msg">Message d\'exception</string>
+    <string name="safe_mode_recorder_st">Trace de la pile</string>
+    <string name="error_message">Message d\'exception</string>
+    <string name="error_type">Type d\'exception</string>
+    <string name="error_file_name">Nom du fichier</string>
+    <string name="error_time">Heure d\'enregistrement</string>
+    <string name="error_version_name">Nom de version</string>
+    <string name="error_git_hash">Hash Git</string>
+    <string name="error_build_time">Date de compilation</string>
+    <string name="tip_default">Astuce : voici l\'astuce par défaut. Si vous voyez ce message, cela signifie qu\'il y a un problème avec HyperCeiler. Veuillez le signaler au développeur dès que possible.</string>
+    <string name="headtip_tip_auto_safe_mode">Le mode sans échec peut désactiver le hook de certaines applications en cas de plantages répétés afin d\'assurer la sécurité. Cette fonctionnalité nécessite la portée System Framework. Nous vous recommandons vivement de cocher la portée System Framework pour activer le mode sans échec.</string>
+    <string name="happy_birthday_hyperceiler">Aujourd\'hui, c\'est l\'anniversaire de HyperCeiler !\nMerci pour votre soutien au cours de l\'année écoulée, et continuons ensemble cette année !</string>
+    <string name="headtip_tip_fuck_coolapk">Ce jour dans l\'histoire : Sevtinge a prononcé un discours important le 14 juillet 2022.</string>
+    <string name="headtip_notice_dead_logger_errcode">Le service de journalisation de l\'appareil fonctionne anormalement et les fonctionnalités de HyperCeiler seront limitées. Veuillez restaurer le service de journalisation.\nCode d\'erreur : %1$s</string>
+    <string name="headtip_notice_dead_logger">Le service de journalisation de l\'appareil fonctionne anormalement et les fonctionnalités de HyperCeiler seront limitées. Veuillez restaurer le service de journalisation.</string>
+    <string name="unsupported_system_func">Cette fonctionnalité n\'est pas prise en charge dans la version actuelle du système</string>
+    <string name="supported_system_func">Cette fonctionnalité est officiellement prise en charge dans la version actuelle du système</string>
+    <string name="unsupported_app_version_func">La version actuelle de l\'application ne prend pas en charge cette fonctionnalité</string>
+    <string name="supported_app_version_func">La version actuelle de l\'application prend en charge cette fonctionnalité</string>
+    <string name="app_version_unavailable_warning_banner">La version de l\'application n\'a pas pu être lue. Pour garantir la sécurité du Hook, toutes les fonctionnalités de cette application ont été désactivées.</string>
+    <string name="feature_doing_func">Cette fonctionnalité est en cours de développement, restez à l\'écoute.</string>
+    <string name="search_result_not_available">Cette fonctionnalité n\'est peut-être pas prise en charge sur cet appareil ou est masquée sous certaines options</string>
+    <!--System UI-->
+    <string name="system_ui">Interface système</string>
+    <!--System launcher-->
+    <string name="mihome">Lanceur système</string>
+    <!--Settings-->
+    <string name="system_settings">Paramètres</string>
+    <!--Security/Tablet security center-->
+    <string name="security_center_hyperos">Sécurité</string>
+    <!--Other-->
+    <string name="exit">Quitter</string>
+    <string name="ignore">Ignorer</string>
+    <string name="disable_suggest">Désactiver la suggestion</string>
+    <string name="enable_suggest">Activer la suggestion</string>
+    <string name="search_apps_hint">Rechercher %d applications</string>
+    <string name="load_apps_failed">Échec du chargement de la liste des applications</string>
+    <string name="unsupported_func_tips">La source actuelle de la portée cible n\'est peut-être pas officielle Xiaomi. Pour des raisons de sécurité, toutes les fonctions de cette portée ont été désactivées. Essayez de passer à un paquet d\'application publié par Xiaomi, ou allez dans "Paramètres HyperCeiler - Options pour les développeurs - Mode débogage" pour spécifier la version montée et réessayez.</string>
+    <string name="debug_mode_running">La portée cible actuelle est en mode débogage. Si ce n\'est pas nécessaire, veuillez le désactiver.\nVersion actuelle de l\'application : %1$s\nVersion cible sélectionnée : %2$s\nHook réussi : %3$s</string>
+    <string name="debug_mode_switch">Version de débogage</string>
+
+    <!--AICR-->
+    <string name="aicr_modify_browser_copy">Modifier le navigateur utilisé pour la copie directe</string>
+    <string name="aicr_preferred_browser">Navigateur préféré</string>
+    <string name="aicr_default_browser">Navigateur par défaut</string>
+
+    <string name="mishare_use_default_browser">Ouvrir les liens Web partagés dans le navigateur par défaut</string>
+    <string name="voiceassist_use_default_browser">Ouvrir les liens Web reconnus dans le navigateur par défaut</string>
+    <string name="system_settings_router_use_default_browser">Ouvrir la gestion du routeur Xiaomi dans le navigateur par défaut</string>
+    <string name="quicksearchbox_use_default_browser">Rechercher avec le navigateur par défaut</string>
+    <string name="quicksearchbox_use_default_browser_desc">Supprimer la dépendance au navigateur Xiaomi pour la recherche Web, IA et OneSearch, et ouvrir les liens de recherche dans le navigateur par défaut</string>
+</resources>

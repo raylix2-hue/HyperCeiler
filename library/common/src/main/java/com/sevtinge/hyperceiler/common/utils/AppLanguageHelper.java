@@ -31,7 +31,7 @@ public class AppLanguageHelper {
 
     public static final String[] APP_LANGUAGES = {
         "en", "zh_CN", "zh_TW", "zh_HK", "ja_JP", "pl_PL", "ru_RU", "ar_SA", "es_ES",
-        "pt_BR", "id_ID", "tr_TR", "vi_VN", "it_IT", "de_DE", "uk_UA", "zh_ME"
+        "pt_BR", "id_ID", "tr_TR", "vi_VN", "it_IT", "de_DE", "fr_FR", "uk_UA", "zh_ME"
     };
     private static final int[] APP_LANGUAGE_LABELS = {
         R.string.settings_app_en,
@@ -49,6 +49,7 @@ public class AppLanguageHelper {
         R.string.settings_app_vi_vn,
         R.string.settings_app_it_it,
         R.string.settings_app_de_de,
+        R.string.settings_app_fr_fr,
         R.string.settings_app_uk_ua,
         R.string.settings_app_zh_me
     };

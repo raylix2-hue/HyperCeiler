@@ -61,8 +61,19 @@ jobs:
         with:
           cache-overwrite-existing: true
 
+      - name: Check Signing Secret
+        id: check_signing
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |
+          if [ -n "$SIGNING_KEY" ]; then
+            echo "has_signing=true" >> $GITHUB_OUTPUT
+          else
+            echo "has_signing=false" >> $GITHUB_OUTPUT
+          fi
+
       - name: Create Sign File
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && steps.check_signing.outputs.has_signing == 'true'
         run: |
           touch signing.properties
           echo storePassword=${{ secrets.KEY_STORE_PASSWORD }} >> signing.properties
@@ -74,14 +85,14 @@ jobs:
           echo "GIT_TOKEN=${{ secrets.GIT_TOKEN }}" >> $GITHUB_ENV
 
       - name: Build with Gradle (Canary)
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && steps.check_signing.outputs.has_signing == 'true'
         shell: bash
         run: |
           ./gradlew assembleCanary
           echo "IS_DEBUG=false" >> $GITHUB_ENV
 
       - name: Build with Gradle (Debug)
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || steps.check_signing.outputs.has_signing != 'true'
         shell: bash
         env:
           GIT_ACTOR: ${{ github.actor }}
@@ -122,6 +133,7 @@ jobs:
 
   push_to_canary_group:
     if: |
+      github.repository == 'ReChronoRain/HyperCeiler' &&
       github.event_name == 'push' &&
       github.ref == 'refs/heads/main' &&
       github.ref_type != 'tag' &&

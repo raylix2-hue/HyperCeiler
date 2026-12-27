@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ This file is part of HyperCeiler.
+  ~
+  ~ HyperCeiler is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <https://www.gnu.org/licenses/>.
+  ~
+  ~ Copyright (C) 2023-2026 HyperCeiler Contributions
+  -->
+<resources>
+    <!--Introduction to Xposed Modules-->
+    <string name="xposed_description">Make HyperOS Great Again!</string>
+    <!--String reuse-->
+    <string name="floating_window">Fenêtre flottante</string>
+    <!--Multi-list Array-->
+    <string name="tiles_gms">Services Google Play</string>
+    <string name="tiles_snow_leopard_mode">Mode S-Leo</string>
+    <string name="tiles_taplus">Taplus</string>
+    <string name="tiles_5g">Réseau 5G</string>
+    <string name="system_ui_statusbar_music_share">Partager les paroles</string>
+    <string name="system_ui_statusbar_music_send">Relâcher pour envoyer</string>
+    <string name="system_ui_statusbar_music_send_share_text">J\'ai partagé les paroles suivantes depuis %1$s :\n%2$s</string>
+    <string name="system_ui_statusbar_music_notification">Paroles dans la notification Focus</string>
+    <string name="open_by_default">Ouvrir par défaut</string>
+    <string name="security_center_aosp_app_info_label">Infos de l\'app AOSP</string>
+    <string name="security_center_aosp_app_info">Ajouter l\'entrée Infos de l\'app AOSP</string>
+    <string name="security_center_aosp_app_manager_label">Gestionnaire d\'apps AOSP</string>
+    <string name="security_center_aosp_app_manager">Ajouter l\'entrée Gestionnaire d\'apps AOSP</string>
+    <string name="security_center_battery_design_capacity">Capacité nominale</string>
+    <string name="security_center_battery_full_capacity">Capacité réelle</string>
+    <string name="security_center_battery_capacity_format">%1$d mAh</string>
+    <string name="security_center_battery_max_capacity">Capacité maximale</string>
+    <string name="security_center_battery_cycle_count">Nombre de cycles</string>
+    <string name="security_center_battery_voltage">Tension de la batterie</string>
+    <string name="security_center_battery_technology">Technologie de la batterie</string>
+    <string name="security_center_battery_status">État de la batterie</string>
+    <string name="security_center_battery_current_now">Courant actuel</string>
+    <string name="security_center_battery_capacity_level">Niveau de capacité</string>
+    <string name="security_center_battery_time_to_full">Temps restant avant charge complète</string>
+    <string name="security_center_battery_status_charging">En charge</string>
+    <string name="security_center_battery_status_discharging">En décharge</string>
+    <string name="security_center_battery_status_not_charging">Ne charge pas</string>
+    <string name="security_center_battery_status_full">Chargée</string>
+    <string name="security_center_battery_health_good">Normale</string>
+    <string name="security_center_battery_health_overheat">Surchauffe</string>
+    <string name="security_center_battery_health_dead">Hors service</string>
+    <string name="security_center_battery_health_over_voltage">Surtension</string>
+    <string name="security_center_battery_health_cold">Froid</string>
+    <string name="security_center_battery_days_to_full_charge">Jours avant charge complète</string>
+    <string name="security_center_battery_days_format">%1$d jours</string>
+    <string name="security_center_battery_days_less_than_one">&lt; 1 jour</string>
+    <string name="security_center_battery_days_ready">Prochaine charge</string>
+    <string name="security_center_battery_dialog_schedule_title">Planifier la prochaine charge complète</string>
+    <string name="security_center_battery_dialog_schedule_message" formatted="false">Charger à 100 % lors de la prochaine session de charge ?\n\nLe système chargera à 100 % au prochain branchement du chargeur, puis restaurera la limite de 80 % et redémarrera le cycle de 30 jours.</string>
+    <string name="security_center_battery_dialog_schedule_confirm">Planifier</string>
+    <string name="security_center_battery_dialog_cancel_title">Annuler la charge complète planifiée</string>
+    <string name="security_center_battery_dialog_cancel_message" formatted="false">La prochaine charge est déjà planifiée à 100 %. Voulez-vous annuler et restaurer le cycle de protection de 30 jours ?</string>
+    <string name="security_center_battery_dialog_cancel_confirm">Restaurer la protection</string>
+    <string name="security_center_battery_toast_scheduled">Charge complète planifiée pour la prochaine fois</string>
+    <string name="security_center_battery_toast_cancelled">Cycle de protection de 30 jours restauré</string>
+    <string name="security_center_battery_dialog_dismiss">Annuler</string>
+    <string name="app_link_open_always">Autoriser l\'application à ouvrir les liens pris en charge</string>
+    <string name="app_link_open_never">Ne pas autoriser l\'application à ouvrir les liens</string>
+    <string name="dashboard_5g">Utiliser la 5G</string>
+    <string name="tiles_sunshine_mode">Mode plein soleil</string>
+    <string name="system_cc_showpct_style_1">En ligne</string>
+    <string name="system_cc_showpct_style_2">Explicite</string>
+    <string name="media_control_ground_mode_1">Pochette</string>
+    <string name="media_control_ground_mode_2">Pochette floutée</string>
+    <string name="media_control_ground_mode_3">Dégradé radial</string>
+    <string name="media_control_ground_mode_4">Dégradé linéaire</string>
+    <string name="media_control_ground_mode_5">Flou matériel</string>
+    <string name="media_control_album_mode_1">Masquer l\'identifiant de source</string>
+    <string name="media_control_album_mode_2">Invisible</string>
+    <string name="media_control_button_mode_1">Le bouton personnalisé est à l\'extrême droite</string>
+    <string name="media_control_button_mode_2">Le bouton lecture est à l\'extrême gauche</string>
+    <string name="notes_unlock_ai_mode_1">Ancienne version</string>
+    <string name="notes_unlock_ai_mode_2">Nouvelle version</string>
+    <string name="mode_phone">Téléphone</string>
+    <string name="mode_pad">Tablette</string>
+    <string name="misound_bluetooth_type_none">Original</string>
+    <string name="misound_bluetooth_type_dolby">Dolby Atmos</string>
+    <string name="misound_bluetooth_type_misound">Mi Sound</string>
+    <string name="misound_bluetooth_type_keep">Conserver actuel</string>
+    <!--System Framework-->
+    <string name="system_framework_phone_network_title">Paramètres réseau</string>
+    <string name="system_ui_hide_navigation_bar">Masquer la barre de gestes</string>
+    <string name="system_ui_hide_navigation_bar_toast">Ne pas passer à la navigation par boutons</string>
+    <string name="system_ui_hide_navigation_bar_toast_2">Ne pas masquer la barre de gestes</string>
+    <string name="system_ui_hide_navigation_bar_more">Veuillez redémarrer les portées Lanceur système et Interface système</string>
+    <string name="system_framework_guided_access_status">Protection renforcée</string>
+    <string name="system_framework_guided_access_status_more">Lorsque l\'application est épinglée, masquer la barre d\'état et la barre de gestes jusqu\'au désépinglage</string>
+    <string name="system_framework_guided_access_tile">Tuile Paramètres rapides</string>
+    <string name="system_framework_guided_access_tile_more">Ajouter une tuile « Accès guidé »</string>
+    <string name="system_framework_guided_access_block_dialog">Intercepter la boîte de dialogue d\'épinglage</string>
+    <string name="system_framework_guided_access_block_dialog_more">L\'interception des boîtes de dialogue peut provoquer des problèmes inattendus</string>
+    <string name="system_framework_guided_access_exit_lockscreen">Aller à l\'écran de verrouillage après désépinglage</string>
+    <string name="system_framework_guided_access_exit_lockscreen_more">Après avoir quitté le mode épinglé, aller à l\'écran de verrouillage</string>
+    <string name="system_framework_guided_access">Applications épinglées</string>
+    <string name="system_framework_guided_access_more">Nécessite d\'activer les portées « Interface système » et « Lanceur système » pendant l\'utilisation</string>
+    <!--System UI-->
+    <string name="quick_settings_state_change_message_on_my">%1$s est activé</string>
+    <string name="quick_settings_state_change_message_off_my">%1$s est désactivé</string>
+    <string name="system_control_center_reduce_bright_colors_tile">Atténuation supplémentaire</string>
+    <string name="system_control_center_sunshine_mode">Mode plein soleil</string>
+    <string name="system_control_center_sunshine_mode_brightness">Luminosité du mode plein soleil</string>
+    <string name="system_control_center_sunshine_mode_brightness_desc">Une luminosité très élevée peut entraîner le vieillissement de l\'écran, un marquage (burn-in) et d\'autres conséquences irréversibles. Il est recommandé de choisir la luminosité avec modération.</string>
+    <!--Settings-->
+    <string name="system_settings_wifipassword_btn_title">Voir</string>
+    <string name="system_settings_wifi_password_label">Mot de passe</string>
+    <string name="system_settings_wifi_password_dlgtitle">Détails Wi-Fi</string>
+    <!--Mi Share-->
+    <string name="mishare">Xiaomi Share</string>
+    <string name="mishare_disable_mishare_auto_off">Désactiver l\'arrêt automatique de Xiaomi Share</string>
+    <string name="mishare_hook_switch_mode_all">Tout le monde</string>
+    <!--Smart cards-->
+    <string name="tsmclient">Cartes intelligentes</string>
+    <string name="tsmclient_auto_nfc">Gérer le NFC automatiquement</string>
+    <string name="tsmclient_auto_nfc_desc">Le NFC s\'active automatiquement à l\'ouverture de la page de paiement par carte et se désactive automatiquement à la fermeture.</string>
+    <string name="tsmclient_nfc_turning_on">Activation automatique du NFC…</string>
+    <string name="tsmclient_nfc_turn_on_manually">Activer le NFC manuellement</string>
+    <string name="tsmclient_nfc_turn_on_failed">Échec de l\'activation automatique du NFC</string>
+
+    <!--Mi Wallet-->
+    <string name="wallet">Mi Wallet</string>
+    <string name="wallet_disable_splash_ad">Supprimer les publicités au démarrage</string>
+    <string name="wallet_disable_splash_ad_desc">Ignorer l\'écran de démarrage et bloquer les requêtes publicitaires</string>
+    <!--AICR-->
+    <string name="aicr">Moteur IA Xiaomi</string>
+    <!--XMSF-->
+    <string name="xmsf">Xiaomi Service Framework</string>
+    <string name="xmsf_unlock_foucs_app_sign_white_list">Déverrouiller la vérification de signature de la liste blanche des notifications Focus</string>
+    <!--Other-->
+    <string name="share_center">Xiaomi Smart Hub</string>
+    <string name="new_task">Nouvelle tâche</string>
+    <string name="custom_hook">Personnalisé</string>
+    <string name="various_install_app_info_version_name">Nom de version</string>
+    <string name="various_install_app_info_version_code">Code de version</string>
+    <string name="various_install_app_info_sdk">SDK pris en charge</string>
+    <string name="various_install_app_size">Taille</string>
+    <string name="app_details_playstore">Ouvrir dans le Play Store</string>
+    <string name="app_details_launch">Lancer</string>
+    <string name="app_details_nolaunch">L\'application n\'a pas d\'activité de lancement par défaut</string>
+    <string name="app_details_apk_file">Répertoire de l\'APK</string>
+    <string name="app_details_apk_version_code">Numéro de version de l\'app</string>
+    <string name="app_details_data_path">Répertoire des données</string>
+    <string name="app_details_app_uid">ID utilisateur</string>
+    <string name="app_details_sdk">Version SDK cible</string>
+    <string name="app_details_min_sdk">Version SDK minimale</string>
+    <string name="disable_app_settings">C\'est une mauvaise idée !</string>
+    <string name="disable_app_title">Voulez-vous vraiment désactiver l\'application ?</string>
+    <string name="disable_app_text">S\'il s\'agit d\'une application système essentielle, sa désactivation pourrait causer des dommages.</string>
+    <string name="disable_app_fail">Échec de la modification de l\'état de l\'application</string>
+    <string name="system_notifrowmenu_appinfo">Infos de l\'app</string>
+    <string name="system_notifrowmenu_openinfw">Fenêtre flottante</string>
+    <string name="system_notifrowmenu_forceclose">Forcer l\'arrêt</string>
+    <!--Home-->
+    <string name="home_share_apk_preparing">Préparation du fichier…</string>
+    <string name="home_share_apk_preparing_split">Empaquetage des APK fractionnés (%1$d fichiers)…</string>
+    <string name="home_share_apk_failed">Échec du partage</string>
+    <string name="home_share_apk_prepare_failed">Échec de la préparation du fichier</string>
+    <string name="accessibility_direct_granted">Accessibilité accordée : %1$s</string>
+</resources>
